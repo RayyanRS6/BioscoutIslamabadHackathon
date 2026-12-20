@@ -21,8 +21,8 @@ Requires Python 3.10 or newer.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/RayyanRS6/BioscoutIslamabad-Hackathon.git
-   cd BioscoutIslamabad-Hackathon
+   git clone https://github.com/RayyanRS6/BioscoutIslamabadHackathon.git
+   cd BioscoutIslamabadHackathon
    ```
 
 2. **Create a virtual environment (recommended)**
